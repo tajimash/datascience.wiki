@@ -1,0 +1,1 @@
+[［活性化関数］シグモイド関数（Sigmoid function）とは？](https://www.atmarkit.co.jp/ait/articles/2003/04/news021.html)
